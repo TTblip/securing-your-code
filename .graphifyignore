@@ -1,0 +1,19 @@
+# Graphify: code only. Keep images, secrets and key material out of the graph.
+secrets.txt
+encryptionkeys/
+ftp/
+uploads/
+screenshots/
+frontend/src/assets/
+monitoring/
+vagrant/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+*.ai
+*.stl
+*.kdbx
+*.pyc
+*.bak
